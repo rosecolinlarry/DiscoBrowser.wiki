@@ -15,6 +15,10 @@ Current features and changes actively being worked on.
   - Add ability to enter exact dialogue id and convo id
 - Variables
   - Show variable descriptions on hover
+- Add ability to jump to hubs
+- Add ability to sort or view all hubs
+- Stop text being highlighted in the next dialogue options when rapidly clicking, but still allow text to be highlighted or at least copied
+- Add conversant name on hover of the id, and/or combine the two rows in the more details column to save space
 
 # Future Development
 
