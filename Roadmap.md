@@ -45,3 +45,5 @@ Under consideration, but either requires more research or the value to work rati
 - Add better game resemblance
 - Search query builder
 - Export features for search results
+- Enhanced Google Tags/Analytics
+    - Use Google Tags to see how the site is being used to then include most popular searches/autocomplete based on others' searches
